@@ -1,159 +1,254 @@
 # 📊 Customer Churn Analysis using Python
 
+![Python](https://img.shields.io/badge/Python-3.x-blue)
+![Pandas](https://img.shields.io/badge/Pandas-Data%20Analysis-green)
+![NumPy](https://img.shields.io/badge/NumPy-Numerical%20Computing-blue)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-Visualization-orange)
+![EDA](https://img.shields.io/badge/EDA-Exploratory%20Data%20Analysis-red)
+![License](https://img.shields.io/badge/License-MIT-yellow)
+
+---
+
 ## 📌 Project Overview
 
-Customer churn is one of the most important business problems for subscription-based companies. This project analyzes customer churn using Python and Exploratory Data Analysis (EDA) to identify the major factors influencing customer attrition.
+Customer churn is one of the biggest challenges for subscription-based businesses. Retaining existing customers is significantly more cost-effective than acquiring new ones.
 
-The project uses the IBM Telco Customer Churn dataset and answers business questions through data visualization and statistical analysis.
+This project performs **Exploratory Data Analysis (EDA)** on the IBM Telco Customer Churn dataset using Python to uncover patterns behind customer attrition and provide business recommendations to improve customer retention.
 
 ---
 
 ## 🎯 Business Objective
 
-The objective of this project is to:
+The primary objective of this analysis is to answer key business questions such as:
 
-- Understand customer churn behavior
-- Identify factors contributing to customer attrition
-- Generate actionable business insights
-- Recommend customer retention strategies
+- Which customers are most likely to churn?
+- Does contract type affect churn?
+- How do monthly charges influence churn?
+- Which payment methods have the highest churn?
+- Which customer segments should be targeted for retention campaigns?
 
 ---
 
-## 📂 Dataset
+# 📂 Dataset
 
 **Dataset:** IBM Telco Customer Churn Dataset
 
-The dataset contains customer demographic information, subscription details, billing information, and churn status.
-
-Total Records: **7043**
-
-Total Features: **33**
-
----
-
-## 🛠️ Technologies Used
-
-- Python
-- Pandas
-- NumPy
-- Matplotlib
-- Jupyter Notebook
+- 7043 Customer Records
+- 33 Features
+- Customer Demographics
+- Services
+- Billing Information
+- Contract Details
+- Customer Lifetime Value (CLTV)
+- Churn Status
 
 ---
 
-## 📈 Project Workflow
+# 🛠️ Technologies Used
 
-- Data Loading
-- Data Understanding
-- Data Cleaning
-- Exploratory Data Analysis (EDA)
-- Business Question Analysis
-- Data Visualization
-- Business Insights
-- Business Recommendations
-
----
-
-## 📊 Business Questions Answered
-
-1. What is the overall customer churn distribution?
-2. Does gender influence customer churn?
-3. Does contract type affect customer churn?
-4. Which payment methods have the highest churn?
-5. Does internet service influence churn?
-6. Are senior citizens more likely to churn?
-7. Does customer tenure impact churn?
-8. Do monthly charges affect churn?
-9. Does Customer Lifetime Value (CLTV) influence churn?
-10. What are the top customer churn reasons?
-11. Which contract type has the highest churn rate?
+| Technology | Purpose |
+|------------|---------|
+| Python | Data Analysis |
+| Pandas | Data Cleaning & Manipulation |
+| NumPy | Numerical Operations |
+| Matplotlib | Data Visualization |
+| Jupyter Notebook | Analysis Environment |
 
 ---
 
-## 📷 Project Screenshots
-
-### Customer Churn Distribution
-
-![Churn Distribution](screenshots/churn_distribution.png)
-
----
-
-### Contract Type vs Customer Churn
-
-![Contract](screenshots/contract_vs_churn.png)
-
----
-
-### Payment Method vs Customer Churn
-
-![Payment](screenshots/payment_method_vs_churn.png)
-
----
-
-### Internet Service vs Customer Churn
-
-![Internet](screenshots/internet_service_vs_churn.png)
-
----
-
-### Monthly Charges vs Customer Churn
-
-![Monthly Charges](screenshots/monthly_charges_vs_churn.png)
-
----
-
-### Customer Lifetime Value
-
-![CLTV](screenshots/cltv_vs_churn.png)
-
----
-
-### Customer Churn Reasons
-
-![Reasons](screenshots/churn_reasons.png)
-
----
-
-## 💡 Key Insights
-
-- Month-to-Month customers show the highest churn.
-- Customers using Electronic Check exhibit higher churn.
-- Fiber Optic customers are more likely to churn.
-- Customers with shorter tenure have a higher probability of leaving.
-- Higher monthly charges are associated with increased churn.
-- Competitor offers and poor customer support are major churn reasons.
-
----
-
-## 🚀 Business Recommendations
-
-- Encourage customers to switch to long-term contracts.
-- Improve customer support services.
-- Offer personalized retention campaigns.
-- Review pricing strategies.
-- Develop loyalty programs for high-value customers.
-
----
-
-## 📁 Project Structure
+# 📊 Project Workflow
 
 ```
-Customer-Churn-Analysis/
+Data Collection
+      │
+      ▼
+Data Understanding
+      │
+      ▼
+Data Cleaning
+      │
+      ▼
+Exploratory Data Analysis
+      │
+      ▼
+Business Questions
+      │
+      ▼
+Visualization
+      │
+      ▼
+Business Insights
+      │
+      ▼
+Recommendations
+```
+
+---
+
+# 📈 Business Questions Answered
+
+- Customer Churn Distribution
+- Gender vs Customer Churn
+- Contract Type vs Customer Churn
+- Payment Method vs Customer Churn
+- Internet Service vs Customer Churn
+- Senior Citizen vs Customer Churn
+- Tenure vs Customer Churn
+- Monthly Charges vs Customer Churn
+- Customer Lifetime Value (CLTV) Analysis
+- Top Customer Churn Reasons
+- Customer Churn Rate by Contract Type
+
+---
+
+# 📷 Project Visualizations
+
+## Customer Churn Distribution
+
+![](screenshots/churn_distribution.png)
+
+---
+
+## Gender vs Customer Churn
+
+![](screenshots/gender_vs_churn.png)
+
+---
+
+## Contract Type vs Customer Churn
+
+![](screenshots/contract_vs_churn.png)
+
+---
+
+## Payment Method vs Customer Churn
+
+![](screenshots/payment_method_vs_churn.png)
+
+---
+
+## Internet Service vs Customer Churn
+
+![](screenshots/internet_service_vs_churn.png)
+
+---
+
+## Senior Citizen vs Customer Churn
+
+![](screenshots/senior_citizen_vs_churn.png)
+
+---
+
+## Tenure Distribution
+
+![](screenshots/tenure_vs_churn.png)
+
+---
+
+## Monthly Charges Analysis
+
+![](screenshots/monthly_charges_vs_churn.png)
+
+---
+
+## Customer Lifetime Value
+
+![](screenshots/cltv_vs_churn.png)
+
+---
+
+## Top Churn Reasons
+
+![](screenshots/churn_reasons.png)
+
+---
+
+## Churn Rate by Contract
+
+![](screenshots/contract_churn_rate.png)
+
+---
+
+# 💡 Key Insights
+
+- Approximately **27%** of customers have churned.
+- Month-to-Month customers exhibit the highest churn rate.
+- Customers using Electronic Check are more likely to churn.
+- Fiber Optic users churn more frequently than DSL users.
+- Customers with shorter tenure have significantly higher churn.
+- Higher Monthly Charges are associated with increased churn.
+- Customers with One-Year and Two-Year contracts are retained more effectively.
+- Competitor offers are among the leading churn reasons.
+
+---
+
+# 📌 Business Recommendations
+
+- Encourage customers to move from Month-to-Month to Annual contracts.
+- Improve customer service quality.
+- Introduce loyalty rewards for long-term customers.
+- Review pricing strategies for high monthly charge customers.
+- Launch targeted retention campaigns for high-risk customer segments.
+- Closely monitor churn reasons and customer feedback.
+
+---
+
+# 📁 Repository Structure
+
+```
+Customer-Churn-Analysis
 │
-├── Dataset/
-├── notebooks/
-├── screenshots/
+├── Dataset
+├── notebooks
+├── screenshots
 ├── README.md
-├── requirements.txt
 ├── LICENSE
+├── requirements.txt
 └── .gitignore
 ```
 
 ---
 
-## 👨‍💻 Author
+# ▶️ How to Run
+
+Clone the repository
+
+```bash
+git clone https://github.com/aaayush27/Customer-Churn-Analysis.git
+```
+
+Navigate into the project
+
+```bash
+cd Customer-Churn-Analysis
+```
+
+Install dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+Launch Jupyter Notebook
+
+```bash
+jupyter notebook
+```
+
+---
+
+# 📬 Contact
 
 **Ayush Patil**
 
-- LinkedIn: https://www.linkedin.com/in/ayush-patil-27ap/
-- GitHub: https://github.com/aaayush27
+📧 Email: aayushpatil39146@gmail.com
+
+💼 LinkedIn:
+https://www.linkedin.com/in/ayush-patil-27ap/
+
+🐙 GitHub:
+https://github.com/aaayush27
+
+---
+
+## ⭐ If you found this project useful, consider giving it a star.
